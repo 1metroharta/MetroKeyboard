@@ -1,5 +1,7 @@
 # Metro Keyboard
 
+![Build Android and iOS](https://github.com/1metroharta/MetroKeyboard/actions/workflows/build.yml/badge.svg?branch=main)
+
 <img src="docs/icon.png" width="150" alt="Иконка Metro Keyboard" align="right" />
 
 Клавиатура для Android и iOS с красивым интерфейсом: **80 раскладок**, **12 тем** (6 бесплатных и 6 бонусных), офлайн-автозамена и награды за набор текста.
@@ -141,5 +143,5 @@ dist/                    готовые APK и IPA
 
 - `cd android && ./gradlew testDebugUnitTest` — 11 JVM-тестов: 6 на автозамену, 5 на правила наград.
 - `python3 tools/generate_data.py` проверяет, что раскладок ровно 80, ID и наборы рядов уникальны, тем 12.
-- Android-приложение и клавиатура компилируются в APK. В среде сборки не было эмулятора и iPhone, поэтому ввод текста, открытие настроек и установка на реальные устройства не проверялись вручную.
-- iOS-код в этой Linux-среде не компилировался: сборка выполняется в macOS CI. Если CI недоступен, соберите проект в Xcode по шагам выше.
+- Android: `testDebugUnitTest` и `assembleRelease` проходят; APK проверен `apksigner` (схема подписи v2), манифест содержит IME-сервис, внутри есть JSON-ассеты. Эмулятора в среде сборки не было, поэтому ввод текста, системное окно выбора и установка на телефон вручную не проверялись.
+- iOS: GitHub Actions на `macos-15` сгенерировал Xcode-проект, собрал приложение и расширение и упаковал `dist/ios/MetroKeyboard-unsigned.ipa`. В IPA есть `PlugIns/MetroKeyboardExtension.appex`, `Assets.car` и все JSON-ресурсы. IPA не подписан: установка на iPhone не проверялась, для устройства подпишите проект в Xcode.
