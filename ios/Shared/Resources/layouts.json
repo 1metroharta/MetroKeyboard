@@ -1,0 +1,1132 @@
+[
+  {
+    "id": "en_qwerty",
+    "name": "English QWERTY",
+    "native": "English",
+    "language": "Английский",
+    "group": "Латиница",
+    "locale": "en",
+    "autocorrect": true,
+    "rows": [
+      "qwertyuiop",
+      "asdfghjkl",
+      "zxcvbnm"
+    ]
+  },
+  {
+    "id": "en_dvorak",
+    "name": "English Dvorak",
+    "native": "English",
+    "language": "Английский",
+    "group": "Латиница",
+    "locale": "en",
+    "autocorrect": false,
+    "rows": [
+      "',.pyfgcrl",
+      "aoeuidhtns",
+      ";qjkxbmwvz"
+    ]
+  },
+  {
+    "id": "en_colemak",
+    "name": "English Colemak",
+    "native": "English",
+    "language": "Английский",
+    "group": "Латиница",
+    "locale": "en",
+    "autocorrect": false,
+    "rows": [
+      "qwfpgjluy;",
+      "arstdhneio",
+      "zxcvbkm"
+    ]
+  },
+  {
+    "id": "en_workman",
+    "name": "English Workman",
+    "native": "English",
+    "language": "Английский",
+    "group": "Латиница",
+    "locale": "en",
+    "autocorrect": false,
+    "rows": [
+      "qdrwbjfup;",
+      "ashtgyneoi",
+      "zxcmvk"
+    ]
+  },
+  {
+    "id": "en_colemak_dh",
+    "name": "English Colemak DH",
+    "native": "English",
+    "language": "Английский",
+    "group": "Латиница",
+    "locale": "en",
+    "autocorrect": false,
+    "rows": [
+      "qwfpgjluy;",
+      "arstdhneio",
+      "zxcdvmb"
+    ]
+  },
+  {
+    "id": "en_norman",
+    "name": "English Norman",
+    "native": "English",
+    "language": "Английский",
+    "group": "Латиница",
+    "locale": "en",
+    "autocorrect": false,
+    "rows": [
+      "qwdfpmjkl;",
+      "asetgyuior",
+      "zxcvbhn"
+    ]
+  },
+  {
+    "id": "fr_azerty",
+    "name": "Français AZERTY",
+    "native": "Français",
+    "language": "Французский",
+    "group": "Латиница",
+    "locale": "fr",
+    "autocorrect": false,
+    "rows": [
+      "azertyuiop",
+      "qsdfghjklm",
+      "wxcvbn"
+    ]
+  },
+  {
+    "id": "fr_bepo",
+    "name": "Français BÉPO",
+    "native": "Français",
+    "language": "Французский",
+    "group": "Латиница",
+    "locale": "fr",
+    "autocorrect": false,
+    "rows": [
+      "bépoèdc:z",
+      "auie,tsrnm",
+      "vdljqgfh"
+    ]
+  },
+  {
+    "id": "de_qwertz",
+    "name": "Deutsch QWERTZ",
+    "native": "Deutsch",
+    "language": "Немецкий",
+    "group": "Латиница",
+    "locale": "de",
+    "autocorrect": false,
+    "rows": [
+      "qwertzuiopü",
+      "asdfghjklöä",
+      "yxcvbnmß"
+    ]
+  },
+  {
+    "id": "de_swiss",
+    "name": "Schweizer QWERTZ",
+    "native": "Deutsch (CH)",
+    "language": "Немецкий",
+    "group": "Латиница",
+    "locale": "de",
+    "autocorrect": false,
+    "rows": [
+      "qwertzuiopü",
+      "asdfghjklöä",
+      "yxcvbnm"
+    ]
+  },
+  {
+    "id": "de_neo",
+    "name": "Deutsch Neo",
+    "native": "Deutsch",
+    "language": "Немецкий",
+    "group": "Латиница",
+    "locale": "de",
+    "autocorrect": false,
+    "rows": [
+      "xvlcwkhgfqß",
+      "uiaoesnrtd",
+      "pzbm,.:"
+    ]
+  },
+  {
+    "id": "es_qwerty",
+    "name": "Español QWERTY",
+    "native": "Español",
+    "language": "Испанский",
+    "group": "Латиница",
+    "locale": "es",
+    "autocorrect": false,
+    "rows": [
+      "qwertyuiop",
+      "asdfghjklñ",
+      "zxcvbnm"
+    ]
+  },
+  {
+    "id": "es_latam",
+    "name": "Español Latinoamérica",
+    "native": "Español (LatAm)",
+    "language": "Испанский",
+    "group": "Латиница",
+    "locale": "es",
+    "autocorrect": false,
+    "rows": [
+      "qwertyuiop",
+      "asdfghjklñ",
+      "zxcvbnm,"
+    ]
+  },
+  {
+    "id": "pt_abnt",
+    "name": "Português ABNT",
+    "native": "Português (BR)",
+    "language": "Португальский",
+    "group": "Латиница",
+    "locale": "pt",
+    "autocorrect": false,
+    "rows": [
+      "qwertyuiop",
+      "asdfghjklç",
+      "zxcvbnm"
+    ]
+  },
+  {
+    "id": "pt_portugal",
+    "name": "Português Portugal",
+    "native": "Português",
+    "language": "Португальский",
+    "group": "Латиница",
+    "locale": "pt",
+    "autocorrect": false,
+    "rows": [
+      "qwertyuiop",
+      "asdfghjklç",
+      "zxcvbnm,"
+    ]
+  },
+  {
+    "id": "it_qwerty",
+    "name": "Italiano QWERTY",
+    "native": "Italiano",
+    "language": "Итальянский",
+    "group": "Латиница",
+    "locale": "it",
+    "autocorrect": false,
+    "rows": [
+      "qwertyuiop",
+      "asdfghjklò",
+      "zxcvbnm"
+    ]
+  },
+  {
+    "id": "be_azerty",
+    "name": "Belgique AZERTY",
+    "native": "Français (BE)",
+    "language": "Французский",
+    "group": "Латиница",
+    "locale": "fr",
+    "autocorrect": false,
+    "rows": [
+      "azertyuiop",
+      "qsdfghjklmù",
+      "wxcvbn"
+    ]
+  },
+  {
+    "id": "ch_fr",
+    "name": "Suisse Romand",
+    "native": "Français (CH)",
+    "language": "Французский",
+    "group": "Латиница",
+    "locale": "fr",
+    "autocorrect": false,
+    "rows": [
+      "qwertzuiopè",
+      "asdfghjkléà",
+      "yxcvbnmç"
+    ]
+  },
+  {
+    "id": "pl_qwerty",
+    "name": "Polski QWERTY",
+    "native": "Polski",
+    "language": "Польский",
+    "group": "Латиница",
+    "locale": "pl",
+    "autocorrect": false,
+    "rows": [
+      "qwertyuiop",
+      "asdfghjkl;",
+      "zxcvbnm,"
+    ]
+  },
+  {
+    "id": "cs_qwertz",
+    "name": "Čeština QWERTZ",
+    "native": "Čeština",
+    "language": "Чешский",
+    "group": "Латиница",
+    "locale": "cs",
+    "autocorrect": false,
+    "rows": [
+      "qwertzuiopú",
+      "asdfghjklů§",
+      "yxcvbnm,.-"
+    ]
+  },
+  {
+    "id": "sk_qwertz",
+    "name": "Slovenčina QWERTZ",
+    "native": "Slovenčina",
+    "language": "Словацкий",
+    "group": "Латиница",
+    "locale": "sk",
+    "autocorrect": false,
+    "rows": [
+      "qwertzuiopú",
+      "asdfghjklôä",
+      "yxcvbnm,.-"
+    ]
+  },
+  {
+    "id": "hu_qwertz",
+    "name": "Magyar QWERTZ",
+    "native": "Magyar",
+    "language": "Венгерский",
+    "group": "Латиница",
+    "locale": "hu",
+    "autocorrect": false,
+    "rows": [
+      "qwertzuiopőú",
+      "asdfghjkléáű",
+      "íyxcvbnm,.-"
+    ]
+  },
+  {
+    "id": "ro_qwerty",
+    "name": "Română QWERTY",
+    "native": "Română",
+    "language": "Румынский",
+    "group": "Латиница",
+    "locale": "ro",
+    "autocorrect": false,
+    "rows": [
+      "qwertyuiopă",
+      "asdfghjklșț",
+      "zxcvbnm"
+    ]
+  },
+  {
+    "id": "hr_qwertz",
+    "name": "Hrvatski QWERTZ",
+    "native": "Hrvatski",
+    "language": "Хорватский",
+    "group": "Латиница",
+    "locale": "hr",
+    "autocorrect": false,
+    "rows": [
+      "qwertzuiopšđ",
+      "asdfghjklčćž",
+      "yxcvbnm"
+    ]
+  },
+  {
+    "id": "da_qwerty",
+    "name": "Dansk QWERTY",
+    "native": "Dansk",
+    "language": "Датский",
+    "group": "Латиница",
+    "locale": "da",
+    "autocorrect": false,
+    "rows": [
+      "qwertyuiopå",
+      "asdfghjklæø",
+      "zxcvbnm"
+    ]
+  },
+  {
+    "id": "no_qwerty",
+    "name": "Norsk QWERTY",
+    "native": "Norsk",
+    "language": "Норвежский",
+    "group": "Латиница",
+    "locale": "no",
+    "autocorrect": false,
+    "rows": [
+      "qwertyuiopå",
+      "asdfghjkløæ",
+      "zxcvbnm"
+    ]
+  },
+  {
+    "id": "sv_qwerty",
+    "name": "Svenska QWERTY",
+    "native": "Svenska",
+    "language": "Шведский",
+    "group": "Латиница",
+    "locale": "sv",
+    "autocorrect": false,
+    "rows": [
+      "qwertyuiopå",
+      "asdfghjklöä",
+      "zxcvbnm"
+    ]
+  },
+  {
+    "id": "is_qwerty",
+    "name": "Íslenska QWERTY",
+    "native": "Íslenska",
+    "language": "Исландский",
+    "group": "Латиница",
+    "locale": "is",
+    "autocorrect": false,
+    "rows": [
+      "qwertyuiopð",
+      "asdfghjklæö",
+      "zxcvbnmþ"
+    ]
+  },
+  {
+    "id": "et_qwerty",
+    "name": "Eesti QWERTY",
+    "native": "Eesti",
+    "language": "Эстонский",
+    "group": "Латиница",
+    "locale": "et",
+    "autocorrect": false,
+    "rows": [
+      "qwertyuiopü",
+      "asdfghjklöä",
+      "zxcvbnmõ"
+    ]
+  },
+  {
+    "id": "lt_qwerty",
+    "name": "Lietuvių QWERTY",
+    "native": "Lietuvių",
+    "language": "Литовский",
+    "group": "Латиница",
+    "locale": "lt",
+    "autocorrect": false,
+    "rows": [
+      "qwertyuiopų",
+      "asdfghjklšč",
+      "zxcvbnm"
+    ]
+  },
+  {
+    "id": "tr_qwerty",
+    "name": "Türkçe Q",
+    "native": "Türkçe",
+    "language": "Турецкий",
+    "group": "Латиница",
+    "locale": "tr",
+    "autocorrect": false,
+    "rows": [
+      "qwertyuıopğ",
+      "asdfghjklşi",
+      "zxcvbnmöç"
+    ]
+  },
+  {
+    "id": "tr_f",
+    "name": "Türkçe F",
+    "native": "Türkçe",
+    "language": "Турецкий",
+    "group": "Латиница",
+    "locale": "tr",
+    "autocorrect": false,
+    "rows": [
+      "fgğrhtyuıop",
+      "şsdaeinokl",
+      "lçzmbv"
+    ]
+  },
+  {
+    "id": "az_latin",
+    "name": "Azərbaycanca",
+    "native": "Azərbaycanca",
+    "language": "Азербайджанский",
+    "group": "Латиница",
+    "locale": "az",
+    "autocorrect": false,
+    "rows": [
+      "qüertyuiopö",
+      "asdfgĥjklı",
+      "zxcvbnmçş"
+    ]
+  },
+  {
+    "id": "uz_latin",
+    "name": "Oʻzbekcha",
+    "native": "Oʻzbekcha",
+    "language": "Узбекский",
+    "group": "Латиница",
+    "locale": "uz",
+    "autocorrect": false,
+    "rows": [
+      "qwertyuiopʻ",
+      "asdfghjklʼ",
+      "zxcvbnm"
+    ]
+  },
+  {
+    "id": "ru_jcuken",
+    "name": "Русская ЙЦУКЕН",
+    "native": "Русский",
+    "language": "Русский",
+    "group": "Кириллица",
+    "locale": "ru",
+    "autocorrect": true,
+    "rows": [
+      "йцукенгшщзхъ",
+      "фывапролджэ",
+      "ячсмитьбю."
+    ]
+  },
+  {
+    "id": "ru_alpha",
+    "name": "Русская алфавитная",
+    "native": "Русский",
+    "language": "Русский",
+    "group": "Кириллица",
+    "locale": "ru",
+    "autocorrect": false,
+    "rows": [
+      "абвгдеёжзи",
+      "йклмнопрст",
+      "уфхцчшщъы",
+      "ьэюя"
+    ]
+  },
+  {
+    "id": "uk_jcuken",
+    "name": "Українська ЙЦУКЕН",
+    "native": "Українська",
+    "language": "Украинский",
+    "group": "Кириллица",
+    "locale": "uk",
+    "autocorrect": false,
+    "rows": [
+      "йцукенгшщзхї",
+      "фівапролджє",
+      "ячсмитьбюґ"
+    ]
+  },
+  {
+    "id": "be_cyr",
+    "name": "Беларуская",
+    "native": "Беларуская",
+    "language": "Белорусский",
+    "group": "Кириллица",
+    "locale": "be",
+    "autocorrect": false,
+    "rows": [
+      "йцукенгшўзх",
+      "фывапролджэ",
+      "ячсмітьбю"
+    ]
+  },
+  {
+    "id": "bg_phonetic",
+    "name": "Българска фонетична",
+    "native": "Български",
+    "language": "Болгарский",
+    "group": "Кириллица",
+    "locale": "bg",
+    "autocorrect": false,
+    "rows": [
+      "йцукенгшщзхъ",
+      "фхвапролджэ",
+      "ячсмитьбю"
+    ]
+  },
+  {
+    "id": "sr_cyr",
+    "name": "Српска ћирилица",
+    "native": "Српски",
+    "language": "Сербский",
+    "group": "Кириллица",
+    "locale": "sr",
+    "autocorrect": false,
+    "rows": [
+      "љњертзуиопш",
+      "асидфгхјклч",
+      "жѕцвбнмђ"
+    ]
+  },
+  {
+    "id": "mk_cyr",
+    "name": "Македонска",
+    "native": "Македонски",
+    "language": "Македонский",
+    "group": "Кириллица",
+    "locale": "mk",
+    "autocorrect": false,
+    "rows": [
+      "љењртѕуиопш",
+      "асидфгхјклч",
+      "жзџцвбнмѓ"
+    ]
+  },
+  {
+    "id": "kk_cyr",
+    "name": "Қазақша",
+    "native": "Қазақша",
+    "language": "Казахский",
+    "group": "Кириллица",
+    "locale": "kk",
+    "autocorrect": false,
+    "rows": [
+      "әіңғүұқөһ",
+      "йцукенгшщзхъ",
+      "фывапролджэ",
+      "ячсмитьбю"
+    ]
+  },
+  {
+    "id": "ky_cyr",
+    "name": "Кыргызча",
+    "native": "Кыргызча",
+    "language": "Киргизский",
+    "group": "Кириллица",
+    "locale": "ky",
+    "autocorrect": false,
+    "rows": [
+      "өүң",
+      "йцукенгшщзхъ",
+      "фывапролджэ",
+      "ячсмитьбю"
+    ]
+  },
+  {
+    "id": "mn_cyr",
+    "name": "Монгол хэл",
+    "native": "Монгол",
+    "language": "Монгольский",
+    "group": "Кириллица",
+    "locale": "mn",
+    "autocorrect": false,
+    "rows": [
+      "фцужэнгшүзх",
+      "ывапролджэ",
+      "ячсмитьбю"
+    ]
+  },
+  {
+    "id": "tg_cyr",
+    "name": "Тоҷикӣ",
+    "native": "Тоҷикӣ",
+    "language": "Таджикский",
+    "group": "Кириллица",
+    "locale": "tg",
+    "autocorrect": false,
+    "rows": [
+      "ғқҳӣӯҷ",
+      "йцукенгшщзхъ",
+      "фывапролджэ",
+      "ячсмитьбю"
+    ]
+  },
+  {
+    "id": "tt_cyr",
+    "name": "Татарча",
+    "native": "Татарча",
+    "language": "Татарский",
+    "group": "Кириллица",
+    "locale": "tt",
+    "autocorrect": false,
+    "rows": [
+      "әөүҗңһ",
+      "йцукенгшщзхъ",
+      "фывапролджэ",
+      "ячсмитьбю"
+    ]
+  },
+  {
+    "id": "ba_cyr",
+    "name": "Башҡортса",
+    "native": "Башҡортса",
+    "language": "Башкирский",
+    "group": "Кириллица",
+    "locale": "ba",
+    "autocorrect": false,
+    "rows": [
+      "әөүҙҫңһ",
+      "йцукенгшщзхъ",
+      "фывапролджэ",
+      "ячсмитьбю"
+    ]
+  },
+  {
+    "id": "cv_cyr",
+    "name": "Чӑвашла",
+    "native": "Чӑвашла",
+    "language": "Чувашский",
+    "group": "Кириллица",
+    "locale": "cv",
+    "autocorrect": false,
+    "rows": [
+      "ӑӗҫӳйцукенгш",
+      "щзхъфывапро",
+      "лджэячсмить"
+    ]
+  },
+  {
+    "id": "ce_cyr",
+    "name": "Нохчийн мотт",
+    "native": "Нохчийн",
+    "language": "Чеченский",
+    "group": "Кириллица",
+    "locale": "ce",
+    "autocorrect": false,
+    "rows": [
+      "ӏйцукенгшщз",
+      "хъфывапролд",
+      "жэячсмитьбю"
+    ]
+  },
+  {
+    "id": "os_cyr",
+    "name": "Ирон ӕвзаг",
+    "native": "Ирон",
+    "language": "Осетинский",
+    "group": "Кириллица",
+    "locale": "os",
+    "autocorrect": false,
+    "rows": [
+      "ӕйцукенгшщз",
+      "хъфывапролд",
+      "жэячсмитьбю"
+    ]
+  },
+  {
+    "id": "el_greek",
+    "name": "Ελληνικά",
+    "native": "Ελληνικά",
+    "language": "Греческий",
+    "group": "Другие",
+    "locale": "el",
+    "autocorrect": false,
+    "rows": [
+      ";ςερτυθιοπ",
+      "ασδφγηξκλ",
+      "ζχψωβνμ"
+    ]
+  },
+  {
+    "id": "he_hebrew",
+    "name": "עברית",
+    "native": "עברית",
+    "language": "Иврит",
+    "group": "Другие",
+    "locale": "he",
+    "autocorrect": false,
+    "rows": [
+      "קראטוןםפ",
+      "שדגכעיחלךף",
+      "זסבהנמצתץ"
+    ]
+  },
+  {
+    "id": "ar_arabic",
+    "name": "العربية",
+    "native": "العربية",
+    "language": "Арабский",
+    "group": "Другие",
+    "locale": "ar",
+    "autocorrect": false,
+    "rows": [
+      "ضصثقفغعهخحج",
+      "شسيبلاتنمكط",
+      "ئءؤرلاىةوزظ"
+    ]
+  },
+  {
+    "id": "ar_pc",
+    "name": "العربية الموسعة",
+    "native": "العربية",
+    "language": "Арабский",
+    "group": "Другие",
+    "locale": "ar",
+    "autocorrect": false,
+    "rows": [
+      "ضصثقفغعهخحجد",
+      "شسيبلاتنمكط",
+      "ئءؤرلاىةوزظ"
+    ]
+  },
+  {
+    "id": "fa_persian",
+    "name": "فارسی",
+    "native": "فارسی",
+    "language": "Персидский",
+    "group": "Другие",
+    "locale": "fa",
+    "autocorrect": false,
+    "rows": [
+      "ضصثقفغعهخحج",
+      "شسیبلاتنمکگ",
+      "ظطزرذدپو"
+    ]
+  },
+  {
+    "id": "ur_urdu",
+    "name": "اردو",
+    "native": "اردو",
+    "language": "Урду",
+    "group": "Другие",
+    "locale": "ur",
+    "autocorrect": false,
+    "rows": [
+      "طصھدٹپتبجح",
+      "موسفکاگہرے",
+      "قفقغشزذو"
+    ]
+  },
+  {
+    "id": "hy_armenian",
+    "name": "Հայերեն",
+    "native": "Հայերեն",
+    "language": "Армянский",
+    "group": "Другие",
+    "locale": "hy",
+    "autocorrect": false,
+    "rows": [
+      "էթփձջւևռտը",
+      "ասդֆքհճկլ",
+      "ցգվբնմշ"
+    ]
+  },
+  {
+    "id": "ka_georgian",
+    "name": "ქართული",
+    "native": "ქართული",
+    "language": "Грузинский",
+    "group": "Другие",
+    "locale": "ka",
+    "autocorrect": false,
+    "rows": [
+      "ქწერტყუთშზ",
+      "ასდფგჰჯკლ",
+      "ზხცვბნმ"
+    ]
+  },
+  {
+    "id": "hi_devanagari",
+    "name": "हिन्दी इनस्क्रिप्ट",
+    "native": "हिन्दी",
+    "language": "Хинди",
+    "group": "Другие",
+    "locale": "hi",
+    "autocorrect": false,
+    "rows": [
+      "ौैाीूबहगदजड",
+      "ोे्िुपरकतचट",
+      "ंमनवलसय"
+    ]
+  },
+  {
+    "id": "mr_devanagari",
+    "name": "मराठी वर्णमाला",
+    "native": "मराठी",
+    "language": "Маратхи",
+    "group": "Другие",
+    "locale": "mr",
+    "autocorrect": false,
+    "rows": [
+      "अआइईउऊऋएऐओऔ",
+      "कखगघङचछजझञ",
+      "टठडढणतथदधन",
+      "पफबभमयरलवश"
+    ]
+  },
+  {
+    "id": "ne_devanagari",
+    "name": "नेपाली वर्णमाला",
+    "native": "नेपाली",
+    "language": "Непальский",
+    "group": "Другие",
+    "locale": "ne",
+    "autocorrect": false,
+    "rows": [
+      "ऋॠऌॐअआइईउऊ",
+      "कखगघङचछजझञ",
+      "टठडढणतथदधन",
+      "पफबभमयरलवश"
+    ]
+  },
+  {
+    "id": "bn_bengali",
+    "name": "বাংলা",
+    "native": "বাংলা",
+    "language": "Бенгальский",
+    "group": "Другие",
+    "locale": "bn",
+    "autocorrect": false,
+    "rows": [
+      "ৌৈাীূবহগদজড",
+      "োে্িুপরকতচট",
+      "ংমনবলসয"
+    ]
+  },
+  {
+    "id": "pa_gurmukhi",
+    "name": "ਪੰਜਾਬੀ",
+    "native": "ਪੰਜਾਬੀ",
+    "language": "Панджаби",
+    "group": "Другие",
+    "locale": "pa",
+    "autocorrect": false,
+    "rows": [
+      "ੌੈਾੀੂਬਹਗਦਜਡ",
+      "ੋੇ੍ਿਪਰਕਤਚਟ",
+      "ੰਮਨਵਲਸਯ"
+    ]
+  },
+  {
+    "id": "gu_gujarati",
+    "name": "ગુજરાતી",
+    "native": "ગુજરાતી",
+    "language": "Гуджарати",
+    "group": "Другие",
+    "locale": "gu",
+    "autocorrect": false,
+    "rows": [
+      "ૌૈાીૂબહગદજડ",
+      "ોે્િુપરકતચટ",
+      "ંમનવલસય"
+    ]
+  },
+  {
+    "id": "or_odia",
+    "name": "ଓଡ଼ିଆ",
+    "native": "ଓଡ଼ିଆ",
+    "language": "Ория",
+    "group": "Другие",
+    "locale": "or",
+    "autocorrect": false,
+    "rows": [
+      "ୌୈାୀୂବହଗଦଜଡ",
+      "ୋେ୍ିୁପରକତଚଟ",
+      "ଂମନଵଲସଯ"
+    ]
+  },
+  {
+    "id": "ta_tamil",
+    "name": "தமிழ்",
+    "native": "தமிழ்",
+    "language": "Тамильский",
+    "group": "Другие",
+    "locale": "ta",
+    "autocorrect": false,
+    "rows": [
+      "ௌைாீூபஹகதஜட",
+      "ோே்ிுபரகதசட",
+      "ஂமநவலஸய"
+    ]
+  },
+  {
+    "id": "te_telugu",
+    "name": "తెలుగు",
+    "native": "తెలుగు",
+    "language": "Телугу",
+    "group": "Другие",
+    "locale": "te",
+    "autocorrect": false,
+    "rows": [
+      "ౌైాీూబహగదజడ",
+      "ోే్ిుపరకతచట",
+      "ంమనవలసయ"
+    ]
+  },
+  {
+    "id": "kn_kannada",
+    "name": "ಕನ್ನಡ",
+    "native": "ಕನ್ನಡ",
+    "language": "Каннада",
+    "group": "Другие",
+    "locale": "kn",
+    "autocorrect": false,
+    "rows": [
+      "ೌೈಾೀೂಬಹಗದಜಡ",
+      "ೋೇ್ಿುಪರಕತಚಟ",
+      "ಂಮನವಲಸಯ"
+    ]
+  },
+  {
+    "id": "ml_malayalam",
+    "name": "മലയാളം",
+    "native": "മലയാളം",
+    "language": "Малаялам",
+    "group": "Другие",
+    "locale": "ml",
+    "autocorrect": false,
+    "rows": [
+      "ൌൈാീൂബഹഗദജഡ",
+      "ോേ്ിുപരകതചട",
+      "ംമനവലസയ"
+    ]
+  },
+  {
+    "id": "si_sinhala",
+    "name": "සිංහල වර්ණමාලාව",
+    "native": "සිංහල",
+    "language": "Сингальский",
+    "group": "Другие",
+    "locale": "si",
+    "autocorrect": false,
+    "rows": [
+      "අආඇඈඉඊඋඌඑඒ",
+      "කඛගඝඞචඡජඣඤ",
+      "ටඨඩඪණතථදධන",
+      "පඵබභමයරලවසහ"
+    ]
+  },
+  {
+    "id": "th_thai",
+    "name": "ไทย Kedmanee",
+    "native": "ไทย",
+    "language": "Тайский",
+    "group": "Другие",
+    "locale": "th",
+    "autocorrect": false,
+    "rows": [
+      "ๆไำพะัีรนยบล",
+      "ฟหกดเ้่าสวง",
+      "ผปแอืทมใฝ"
+    ]
+  },
+  {
+    "id": "lo_lao",
+    "name": "ລາວ",
+    "native": "ລາວ",
+    "language": "Лаосский",
+    "group": "Другие",
+    "locale": "lo",
+    "autocorrect": false,
+    "rows": [
+      "ົ້່າຳພະິີຮນຍ",
+      "ບລຟຫກດເແໂສວງ",
+      "ຜປຝອິືທມໃຝ"
+    ]
+  },
+  {
+    "id": "km_khmer",
+    "name": "ខ្មែរ អក្សរក្រម",
+    "native": "ខ្មែរ",
+    "language": "Кхмерский",
+    "group": "Другие",
+    "locale": "km",
+    "autocorrect": false,
+    "rows": [
+      "កខគឃងចឆជឈញ",
+      "ដឋឌឍណតថទធន",
+      "បផពភមយរលវស",
+      "ហឡអឣឤឥឦឧឨឩ"
+    ]
+  },
+  {
+    "id": "my_burmese",
+    "name": "မြန်မာ",
+    "native": "မြန်မာ",
+    "language": "Бирманский",
+    "group": "Другие",
+    "locale": "my",
+    "autocorrect": false,
+    "rows": [
+      "ဆတနမအဟဂါကစ",
+      "ေျိ့်ြုူးဖ",
+      "ထခလဘသညယပ"
+    ]
+  },
+  {
+    "id": "am_amharic",
+    "name": "አማርኛ",
+    "native": "አማርኛ",
+    "language": "Амхарский",
+    "group": "Другие",
+    "locale": "am",
+    "autocorrect": false,
+    "rows": [
+      "ሀለሐመሠረሰሸቀ",
+      "በተቸኀነኘአከኸወ",
+      "ዐዘዠየደጀገጠጨፀ"
+    ]
+  },
+  {
+    "id": "ja_hiragana",
+    "name": "日本語 ひらがな",
+    "native": "日本語",
+    "language": "Японский",
+    "group": "Другие",
+    "locale": "ja",
+    "autocorrect": false,
+    "rows": [
+      "あいうえおかきくけこ",
+      "さしすせそたちつてと",
+      "なにぬねのはひふへほ"
+    ]
+  },
+  {
+    "id": "ja_katakana",
+    "name": "日本語 カタカナ",
+    "native": "日本語",
+    "language": "Японский",
+    "group": "Другие",
+    "locale": "ja",
+    "autocorrect": false,
+    "rows": [
+      "アイウエオカキクケコ",
+      "サシスセソタチツテト",
+      "ナニヌネノハヒフヘホ"
+    ]
+  },
+  {
+    "id": "ko_hangul",
+    "name": "한국어 두벌식",
+    "native": "한국어",
+    "language": "Корейский",
+    "group": "Другие",
+    "locale": "ko",
+    "autocorrect": false,
+    "rows": [
+      "ㅂㅈㄷㄱㅅㅛㅕㅑㅐㅔ",
+      "ㅁㄴㅇㄹㅎㅗㅓㅏㅣ",
+      "ㅋㅌㅊㅍㅠㅜㅡ"
+    ]
+  },
+  {
+    "id": "zh_pinyin",
+    "name": "中文 拼音",
+    "native": "中文",
+    "language": "Китайский",
+    "group": "Другие",
+    "locale": "zh",
+    "autocorrect": false,
+    "rows": [
+      "qwertyuiopü",
+      "asdfghjkl",
+      "zxcvbnm"
+    ]
+  },
+  {
+    "id": "bo_tibetan",
+    "name": "བོད་ཡིག",
+    "native": "བོད་ཡིག",
+    "language": "Тибетский",
+    "group": "Другие",
+    "locale": "bo",
+    "autocorrect": false,
+    "rows": [
+      "ཀཁགངཅཆཇཉཏཐ",
+      "དནཔཕབམཙཚཛཝ",
+      "ཞཟའཡརལཤསཧཨ"
+    ]
+  }
+]
